@@ -1,8 +1,10 @@
 ## VoiceMouse
 
+**Status:** this repository contains only a written specification, [PROMPT_SPEC.md](PROMPT_SPEC.md), for an Android app that moves a Windows mouse pointer with voice pitch (X) and volume (Y). No app code has been written yet; the spec is meant to be handed to an AI model to generate the code.
+
 ### Overview
 
-The "VoiceMouse" is an Android app designed to allow users to control their mouse pointer on a Windows computer using their pitch to move the pointer along the X-axis and volume to move it along the Y-axis. This app provides a way to interact with your computer, enhancing accessibility and offering a hands-free alternative to traditional mouse control.
+The planned "VoiceMouse" is an Android app designed to allow users to control their mouse pointer on a Windows computer using their pitch to move the pointer along the X-axis and volume to move it along the Y-axis. This app provides a way to interact with your computer, enhancing accessibility and offering a hands-free alternative to traditional mouse control.
 
 ### Goal
 
